@@ -1,0 +1,169 @@
+{
+  "lengths": [
+    32768,
+    49152,
+    65536,
+    98304,
+    131072
+  ],
+  "n_items": 6,
+  "by_length": {
+    "32K": {
+      "L": 32768,
+      "n": 6,
+      "native_oom": false,
+      "native_hits": 6,
+      "native_strict": 6,
+      "pccm_actual_hits": 4,
+      "pccm_actual_strict": 4,
+      "pccm_cov_full": 6,
+      "pccm_oracle_hits": 6,
+      "pccm_oracle_strict": 6,
+      "pccm_noread_hits": 0,
+      "mean_sel": 2032.5,
+      "gold_concept_median_rank": 9.0,
+      "gold_concept_ranks": [
+        12,
+        55,
+        6,
+        5,
+        18,
+        5
+      ]
+    },
+    "48K": {
+      "L": 49152,
+      "n": 6,
+      "native_oom": false,
+      "native_hits": 4,
+      "native_strict": 4,
+      "pccm_actual_hits": 4,
+      "pccm_actual_strict": 4,
+      "pccm_cov_full": 6,
+      "pccm_oracle_hits": 6,
+      "pccm_oracle_strict": 6,
+      "pccm_noread_hits": 0,
+      "mean_sel": 2039.5,
+      "gold_concept_median_rank": 11.0,
+      "gold_concept_ranks": [
+        14,
+        7,
+        9,
+        5,
+        18,
+        13
+      ]
+    },
+    "64K": {
+      "L": 65536,
+      "n": 6,
+      "native_oom": false,
+      "native_hits": 3,
+      "native_strict": 3,
+      "pccm_actual_hits": 4,
+      "pccm_actual_strict": 4,
+      "pccm_cov_full": 6,
+      "pccm_oracle_hits": 6,
+      "pccm_oracle_strict": 6,
+      "pccm_noread_hits": 0,
+      "mean_sel": 2042.3,
+      "gold_concept_median_rank": 11.5,
+      "gold_concept_ranks": [
+        57,
+        8,
+        15,
+        2,
+        29,
+        2
+      ]
+    },
+    "96K": {
+      "L": 98304,
+      "n": 6,
+      "native_oom": false,
+      "native_hits": 2,
+      "native_strict": 2,
+      "pccm_actual_hits": 3,
+      "pccm_actual_strict": 3,
+      "pccm_cov_full": 6,
+      "pccm_oracle_hits": 6,
+      "pccm_oracle_strict": 6,
+      "pccm_noread_hits": 0,
+      "mean_sel": 2045.3,
+      "gold_concept_median_rank": 13.0,
+      "gold_concept_ranks": [
+        35,
+        14,
+        3,
+        5,
+        44,
+        12
+      ]
+    },
+    "128K": {
+      "L": 131072,
+      "n": 6,
+      "native_oom": true,
+      "native_hits": null,
+      "native_strict": null,
+      "pccm_actual_hits": 2,
+      "pccm_actual_strict": 2,
+      "pccm_cov_full": 5,
+      "pccm_oracle_hits": 6,
+      "pccm_oracle_strict": 6,
+      "pccm_noread_hits": 0,
+      "mean_sel": 2046.7,
+      "gold_concept_median_rank": 19.0,
+      "gold_concept_ranks": [
+        40,
+        8,
+        19,
+        5,
+        19,
+        27
+      ]
+    }
+  },
+  "elapsed_s": 1497.3,
+  "ckpt": "/root/autodl-tmp/pccm/runs/pccm_7b_decoupled_s1/pccm_step0400.pt",
+  "provenance": {
+    "timestamp_utc": "2026-12-12T07:51:15Z",
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_mib": 32230.8,
+    "torch_version": "2.8.0+cu128",
+    "transformers_version": "5.24.1",
+    "model_path": "/root/autodl-tmp/pccm/models/Qwen2.5-7B-Instruct",
+    "rope_config": {
+      "model_type": "qwen2",
+      "num_hidden_layers": 28,
+      "hidden_size": 3584,
+      "num_attention_heads": 28,
+      "num_key_value_heads": 4,
+      "max_position_embeddings": 32768,
+      "rope_theta": null,
+      "rope_scaling": {
+        "rope_theta": 1000000.0,
+        "rope_type": "default"
+      }
+    },
+    "ckpt_sha256": "a2ebb8525cf85ae4a837b701ba06a88c7179a716400cd6ec7a45f1792cc1ac41",
+    "code_sha256": "41281e6fc59cfb5d4f9db31806a16e786316c91618a011cca686fd7fbce17557",
+    "code_files_sha256": {
+      "__init__.py": "46fdb152610f581403be86f8c0ab26fd91e176601cf0c0f639d977dc488aac9a",
+      "baselines.py": "b473857860a83d221827805f0eccdb0ab14e958c80c2ec709d7592270d7c556b",
+      "config.py": "88442f8e47a1a83392b6ed3343fcc904a705210b2d4958e68d3e39ef1699b2cc",
+      "data.py": "bf67bb8863582d410350c5d60addf098a8c16110b1edd7d057648aeb81af2215",
+      "eval_suite.py": "d6e61fb77045bc266f957877a41db839ab85c27a08d030cf0f1c0d739eb23d36",
+      "gates.py": "4462cf3e501c320192bc2bcf2eef824f2c89b3400dc197a57cb6663a70c173b9",
+      "layers.py": "407f47d8fc9c433d75652b7c7fa3149740aaa6838594bf236bdf20ee7236b456",
+      "preverify_gate.py": "e5ce11d1359cf3a05cd7cf69f6f6e108d54eac56eaadd686df4cb6263a2fc6b1",
+      "probe_extrapolation.py": "b170508cd12c17cde28f686910422102c90c9b9e22bc96db657595f0ab0671a3",
+      "router.py": "0f32ce6a38d9d79c1f89a102f09c70585059e9ee26f188c9d1e5fcecdbc0da0b",
+      "selector.py": "0f8e89b03488db4823542c4a27cd8c24c81633a9400010304031999a0b56e5cc",
+      "session.py": "51215ef8a42e6b4a5205729b8ad0a4a405f5d9ba4191f5def290dc53a5b3c3e0",
+      "test_cpu.py": "5db8d7cb3ff87f35bafa664d40990a4b4b9c07b95d6566d907dfea425051ebd2",
+      "train.py": "5e022dd1d9432b76776e972ba8dfcf6860c65180712bbb0a97c52eb2139ccadc"
+    },
+    "sdpa_backend": "torch.nn.functional.scaled_dot_product_attention"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "pccm_stage12_release_manifest_v1",
+  "release_version": "stage12_v6",
+  "generated_utc": "2026-12-13T05:26:20Z",
+  "official_platform": "linux",
+  "approved_lineage_manifest_schema": "pccm_lineage_manifest_v4",
+  "approved_lineage_manifest_sha256": "40fdbc87e7a53e6178b44a3b88aad2f026753cfebfd0ed7b63f2fda77595d15b",
+  "approved_code_sha256": "32581f8b8d814a5362e9b36d8cd0312072f93d123ea94f52aaf6021c912f0f1f",
+  "approved_code_files_sha256": {
+    "__init__.py": "46fdb152610f581403be86f8c0ab26fd91e176601cf0c0f639d977dc488aac9a",
+    "audit_lineage.py": "742e3b3f9f30fd1c82036573958a81027ac4c5d7ad8e6aa1fffc72db2004d557",
+    "baselines.py": "52ea8c3256f26832a378a37539deb3da3566e8dd53d5e1b5128fd158326f6079",
+    "config.py": "88442f8e47a1a83392b6ed3343fcc904a705210b2d4958e68d3e39ef1699b2cc",
+    "data.py": "53321053d9cc2531a390818624ee17071956345ff2a842564d1b64e28cb55ad6",
+    "eval_suite.py": "b49ac0b23987e4b1ccfc13f4413077f6710bc9a597608c814ba79730f8a50257",
+    "frozen_registry.py": "f3ace137728b44d131d48c8d0a2abb9134716fc7fca5f9e8b64cfe623345ab5e",
+    "gates.py": "68ce5057212fad02e70540e3e69d8a9c28d69455a32f9d450439baf1e0ed14b1",
+    "layers.py": "407f47d8fc9c433d75652b7c7fa3149740aaa6838594bf236bdf20ee7236b456",
+    "preverify_gate.py": "e5ce11d1359cf3a05cd7cf69f6f6e108d54eac56eaadd686df4cb6263a2fc6b1",
+    "probe_extrapolation.py": "b170508cd12c17cde28f686910422102c90c9b9e22bc96db657595f0ab0671a3",
+    "router.py": "0f32ce6a38d9d79c1f89a102f09c70585059e9ee26f188c9d1e5fcecdbc0da0b",
+    "run_heldout_supervised.py": "1198ca59234c2356f25b744698fc7186a1d56e98189aca6db9cf1c6c886474af",
+    "score_heldout_paired.py": "11ae500af56433f9e54e377f76a186f2c40753f0553eb45780c6cfaf90df309b",
+    "selector.py": "0f8e89b03488db4823542c4a27cd8c24c81633a9400010304031999a0b56e5cc",
+    "session.py": "8e645c5c4e5ffe09fa397d067baa8cfdbcdfb31c60c31afe37a01dc67a59e8ef",
+    "test_cpu.py": "eb5384d7be488dd50118349fe76e3d548c4d43408d053af2dc35299965a9924b",
+    "train.py": "5e022dd1d9432b76776e972ba8dfcf6860c65180712bbb0a97c52eb2139ccadc"
+  },
+  "approved_upstream_ref_sha256": {
+    "dataset2prompt.json": "56d22ad4f382169c2b8a11ff4c982a4a1bea096c8152b0f0b85b64686b157c30",
+    "metrics.py": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+    "pred.py": "fdbb0ab2bb68c822fc35126ac050ec60110396bd14fb6d27bed1969f6361835c",
+    "UPSTREAM_COMMIT_SHA.txt": "fc81e95da18a40bbb27f1f9425dc6c0d023b419018c2f2cb1472e808567c5d06"
+  },
+  "approved_base_models_sha256": {
+    "Qwen2.5-7B-Instruct": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "weights_agg_sha256": "a0791add7876547d2f130f332836ea91c15518c531f1810c257e286e6c645734"
+    },
+    "Qwen2.5-3B-Instruct": {
+      "config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "model.safetensors.index.json": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+      "weights_agg_sha256": "acbce8b6b2f3af31be043228a924e21a58496a6cd7f7a5f44ddb71bf9fa89858"
+    }
+  },
+  "approved_checkpoints_sha256": {
+    "7b_s1": "a2ebb8525cf85ae4a837b701ba06a88c7179a716400cd6ec7a45f1792cc1ac41",
+    "3b_s1": "f27171e54689235cd798581c008c3e3cd0986d172d072f2b6342b4225be7248b",
+    "3b_s2": "b3521b11e652a9cb9c224e59d236e2493dc81da59a11b1209e77424e00d9ab54",
+    "3b_s3": "b774df6edfcc9d6ffeb2bc3bba038958e95c544a1a7b33d2d30bdb6eb8dcd5a0",
+    "3b_fulldir_s1": "5cbe67409a99fd56a3ec4d78fb16e0bedb7e13ef3745872e0ece63d165e055f9"
+  },
+  "approved_metric_package_versions": {
+    "rouge": "1.0.1",
+    "fuzzywuzzy": "0.18.0",
+    "jieba": "0.42.1"
+  },
+  "approved_stage12_matrix": [
+    "7b_native_gpu",
+    "7b_snapkv_2560",
+    "7b_quest_40p",
+    "7b_pccm_s1",
+    "3b_native_gpu",
+    "3b_snapkv_2560",
+    "3b_quest_40p",
+    "3b_pccm_s1",
+    "3b_pccm_s2",
+    "3b_pccm_s3"
+  ],
+  "approved_item_timeout_s": 180.0,
+  "approved_single_turn_budget_max": 2048,
+  "approved_boot_n": 20000,
+  "approved_boot_seed": 20261212,
+  "approved_margin_pts": -3.0
+}

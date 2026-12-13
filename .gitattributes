@@ -1,0 +1,7 @@
+# Keep LF line endings across OSes so SHA-256 manifests verify identically on Linux, macOS, and Windows
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.sha256 text eol=lf
+*.md text eol=lf

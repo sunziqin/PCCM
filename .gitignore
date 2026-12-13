@@ -1,0 +1,39 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Model weights, datasets & large binary artifacts
+models/
+data/
+datasets/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.pkl
+
+# Runtime scratch & lock files
+*.lock
+*.heartbeat.json
+*.supervisor.json
+*.log
+
+# Secrets & editor configs
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

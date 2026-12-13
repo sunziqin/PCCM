@@ -1,0 +1,385 @@
+{
+  "k_values": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "n_per_k": 8,
+  "target_len": 12000,
+  "modes": {
+    "semantic": {
+      "k=1": {
+        "k": 1,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 87.5,
+          "pccm_actual": 75.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 25.0,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 87.5,
+          "pccm_actual": 75.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 25.0,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 100.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 25.0,
+          "pccm_random": 0.0
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 1061.2,
+          "pccm_oracle": 64.0,
+          "pccm_bm25": 1026.0,
+          "pccm_random": 1061.2
+        },
+        "routing_miss_pct": 0.0,
+        "readout_fail_given_cov_pct": 25.0
+      },
+      "k=2": {
+        "k": 2,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 68.75,
+          "pccm_actual": 87.5,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 31.25,
+          "pccm_random": 12.5,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 50.0,
+          "pccm_actual": 75.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 12.5,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 87.5,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 31.25,
+          "pccm_random": 12.5
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 703.4,
+          "pccm_oracle": 144.0,
+          "pccm_bm25": 663.0,
+          "pccm_random": 703.4
+        },
+        "routing_miss_pct": 12.5,
+        "readout_fail_given_cov_pct": 0.0
+      },
+      "k=4": {
+        "k": 4,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 78.12,
+          "pccm_actual": 71.88,
+          "pccm_oracle": 93.75,
+          "pccm_bm25": 9.38,
+          "pccm_random": 3.12,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 25.0,
+          "pccm_actual": 25.0,
+          "pccm_oracle": 75.0,
+          "pccm_bm25": 0.0,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 75.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 15.62,
+          "pccm_random": 6.25
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 904.4,
+          "pccm_oracle": 272.0,
+          "pccm_bm25": 875.0,
+          "pccm_random": 904.4
+        },
+        "routing_miss_pct": 25.0,
+        "readout_fail_given_cov_pct": 4.17
+      },
+      "k=8": {
+        "k": 8,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 64.06,
+          "pccm_actual": 31.25,
+          "pccm_oracle": 89.06,
+          "pccm_bm25": 40.62,
+          "pccm_random": 3.12,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 0.0,
+          "pccm_actual": 0.0,
+          "pccm_oracle": 50.0,
+          "pccm_bm25": 0.0,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 42.19,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 48.44,
+          "pccm_random": 4.69
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 888.6,
+          "pccm_oracle": 528.0,
+          "pccm_bm25": 864.0,
+          "pccm_random": 888.6
+        },
+        "routing_miss_pct": 57.81,
+        "readout_fail_given_cov_pct": 25.93
+      }
+    },
+    "exact": {
+      "k=1": {
+        "k": 1,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 87.5,
+          "pccm_actual": 62.5,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 62.5,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 87.5,
+          "pccm_actual": 62.5,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 62.5,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 100.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 87.5,
+          "pccm_random": 0.0
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 1748.4,
+          "pccm_oracle": 72.0,
+          "pccm_bm25": 1713.5,
+          "pccm_random": 1748.4
+        },
+        "routing_miss_pct": 0.0,
+        "readout_fail_given_cov_pct": 37.5
+      },
+      "k=2": {
+        "k": 2,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 68.75,
+          "pccm_actual": 68.75,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 56.25,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 37.5,
+          "pccm_actual": 50.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 37.5,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 100.0,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 87.5,
+          "pccm_random": 0.0
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 913.0,
+          "pccm_oracle": 136.0,
+          "pccm_bm25": 873.0,
+          "pccm_random": 913.0
+        },
+        "routing_miss_pct": 0.0,
+        "readout_fail_given_cov_pct": 31.25
+      },
+      "k=4": {
+        "k": 4,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 90.62,
+          "pccm_actual": 75.0,
+          "pccm_oracle": 96.88,
+          "pccm_bm25": 71.88,
+          "pccm_random": 3.12,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 62.5,
+          "pccm_actual": 25.0,
+          "pccm_oracle": 87.5,
+          "pccm_bm25": 12.5,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 90.62,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 87.5,
+          "pccm_random": 3.12
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 997.8,
+          "pccm_oracle": 280.0,
+          "pccm_bm25": 951.0,
+          "pccm_random": 997.8
+        },
+        "routing_miss_pct": 9.38,
+        "readout_fail_given_cov_pct": 17.24
+      },
+      "k=8": {
+        "k": 8,
+        "n": 8,
+        "recall_pct": {
+          "native_gpu": 92.19,
+          "pccm_actual": 42.19,
+          "pccm_oracle": 76.56,
+          "pccm_bm25": 46.88,
+          "pccm_random": 3.12,
+          "pccm_noread": 0.0
+        },
+        "exact_all_k_pct": {
+          "native_gpu": 50.0,
+          "pccm_actual": 0.0,
+          "pccm_oracle": 12.5,
+          "pccm_bm25": 0.0,
+          "pccm_random": 0.0,
+          "pccm_noread": 0.0
+        },
+        "coverage_pct": {
+          "pccm_actual": 46.88,
+          "pccm_oracle": 100.0,
+          "pccm_bm25": 71.88,
+          "pccm_random": 4.69
+        },
+        "mean_sel_toks": {
+          "pccm_actual": 736.1,
+          "pccm_oracle": 568.0,
+          "pccm_bm25": 711.5,
+          "pccm_random": 736.1
+        },
+        "routing_miss_pct": 53.12,
+        "readout_fail_given_cov_pct": 10.0
+      }
+    }
+  },
+  "elapsed_s": 638.9,
+  "ckpt": "/root/autodl-tmp/pccm/runs/pccm_3b_decoupled_s1/pccm_step0400.pt",
+  "cfg": {
+    "num_layers": 36,
+    "lower_layers": 6,
+    "read_at": 24,
+    "route_layers": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "teacher_layers": [
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ],
+    "arch_mode": "decoupled",
+    "ratio": 4,
+    "sliding_window": 1024,
+    "sink_k": 4,
+    "low_block": 512,
+    "tail_len": 512,
+    "gap_cap": 64,
+    "page_size": 64,
+    "snr_mult": 2.0,
+    "coalesce_pages": 2,
+    "budget_max": 2048,
+    "budget_min_active": 256,
+    "budget_hist_frac": 0.3,
+    "gate_dim": 8,
+    "gate_kl_lo": 0.15,
+    "gate_kl_hi": 0.55,
+    "gate_mkl_lo": 0.06,
+    "gate_mkl_hi": 0.18,
+    "gate_tau_lo": 0.035,
+    "gate_tau_hi": 0.12,
+    "gate_peak_lo": 0.008,
+    "gate_peak_hi": 0.025,
+    "gate_skip_thresh": 0.2,
+    "l1_cap": 3200,
+    "turn0_budget_cap": 1536,
+    "warm_delta_cap": 512,
+    "min_new_span": 32,
+    "chunk_k_route": 4096,
+    "sdpa_q_chunk": 256,
+    "teacher_gamma": 0.7,
+    "cont_len": 128,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05
+  },
+  "provenance": {
+    "timestamp_utc": "2026-12-12T05:58:16Z",
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_mib": 32230.8,
+    "torch_version": "2.8.0+cu128",
+    "transformers_version": "5.24.1",
+    "model_path": "/root/autodl-tmp/pccm/models/Qwen2.5-3B-Instruct",
+    "rope_config": {
+      "model_type": "qwen2",
+      "num_hidden_layers": 36,
+      "hidden_size": 2048,
+      "num_attention_heads": 16,
+      "num_key_value_heads": 2,
+      "max_position_embeddings": 32768,
+      "rope_theta": null,
+      "rope_scaling": {
+        "rope_theta": 1000000.0,
+        "rope_type": "default"
+      }
+    },
+    "ckpt_sha256": "f27171e54689235cd798581c008c3e3cd0986d172d072f2b6342b4225be7248b",
+    "code_sha256": "46570469216a68ddca9855b706577aae88e2d965863040ba1229391521f0c3fc",
+    "code_files_sha256": {
+      "__init__.py": "46fdb152610f581403be86f8c0ab26fd91e176601cf0c0f639d977dc488aac9a",
+      "baselines.py": "b473857860a83d221827805f0eccdb0ab14e958c80c2ec709d7592270d7c556b",
+      "config.py": "88442f8e47a1a83392b6ed3343fcc904a705210b2d4958e68d3e39ef1699b2cc",
+      "data.py": "bf67bb8863582d410350c5d60addf098a8c16110b1edd7d057648aeb81af2215",
+      "eval_suite.py": "1e305eabf8467ad1774c34cbcb7d6b170a3d8b0e0b6b604422067be48ea8702b",
+      "gates.py": "4462cf3e501c320192bc2bcf2eef824f2c89b3400dc197a57cb6663a70c173b9",
+      "layers.py": "407f47d8fc9c433d75652b7c7fa3149740aaa6838594bf236bdf20ee7236b456",
+      "preverify_gate.py": "e5ce11d1359cf3a05cd7cf69f6f6e108d54eac56eaadd686df4cb6263a2fc6b1",
+      "router.py": "0f32ce6a38d9d79c1f89a102f09c70585059e9ee26f188c9d1e5fcecdbc0da0b",
+      "selector.py": "0f8e89b03488db4823542c4a27cd8c24c81633a9400010304031999a0b56e5cc",
+      "session.py": "51215ef8a42e6b4a5205729b8ad0a4a405f5d9ba4191f5def290dc53a5b3c3e0",
+      "test_cpu.py": "5db8d7cb3ff87f35bafa664d40990a4b4b9c07b95d6566d907dfea425051ebd2",
+      "train.py": "5e022dd1d9432b76776e972ba8dfcf6860c65180712bbb0a97c52eb2139ccadc"
+    },
+    "sdpa_backend": "torch.nn.functional.scaled_dot_product_attention"
+  },
+  "items_jsonl": "/root/autodl-tmp/pccm/runs/ev_density_p0/ev_density_3b_s1.items.jsonl"
+}
